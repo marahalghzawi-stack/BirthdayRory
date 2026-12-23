@@ -1,0 +1,5 @@
+# Client-side routes (/letter, /the-birthday-letter) are handled by React Router.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
